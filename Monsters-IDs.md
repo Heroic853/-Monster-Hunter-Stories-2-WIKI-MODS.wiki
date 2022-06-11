@@ -107,3 +107,10 @@
 * **Yian Kut-Ku**
 * **Zamtrios**
 * **Zinogre**
+* **Makili_Pietru**
+* **Makili_Nova**
+* **Ratha**
+* **Tigrex_Ex**
+* **Aphoton_Ex**
+* **Agnaktor_Ex**
+* **Corupted_Ratha**
