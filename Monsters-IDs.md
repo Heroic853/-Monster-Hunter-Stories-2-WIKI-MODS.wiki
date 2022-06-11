@@ -2,109 +2,109 @@
 * **Apceros** mo
 * **Aptonoth** mo
 * **Arzuros** mo
-* **Ash Kecha Wacha** mo
+* **Ash_Kecha_Wacha** mo
 * **Astalos** mo
-* **Azure Rathalos** mo
+* **Azure_Rathalos** mo
 * **Barioth** mo
 * **Barroth** mo
 * **Basarios** mo
 * **Bazelgeuse** mo
 * **Bhanbara** mo
-* **Black Diablos** mo
+* **Black_Diablos** mo
 * **Black Gravios** mo
-* **Bloodbath Diablos** mo
-* **Blue Yian Kut-Ku** mo
-* **Boltreaver Astalos** mo
+* **Bloodbath_Diablos** mo
+* **Blue_Yian_Kut-Ku** mo
+* **Boltreaver_Astalos** mo
 * **Brachydios** mo
-* **Brute Tigrex** mo
+* **Brute_Tigrex** mo
 * **Bulldrome** mo
 * **Bullfango** mo
 * **Cephadrome** mo
 * **Cephalos** mo
 * **Conga** mo
 * **Congalala** mo
-* **Crimson Qurupeco** mo
-* **Daimyo Hermitaur** mo 
-* **Desert Seltas Queen** mo
+* **Crimson_Qurupeco** mo
+* **Daimyo_Hermitaur** mo 
+* **Desert_Seltas_Queen** mo
 * **Deviljho** mo
 * **Diablos** mo
-* **Dreadking Rathalos** mo
-* **Dreadqueen Rathian** mo
+* **Dreadking_Rathalos** mo
+* **Dreadqueen_Rathian** mo
 * **Durambos** mo
-* **Elderfrost Gammoth** mo
-* **Fulgur Anjanath** mo
+* **Elderfrost_Gammoth** mo
+* **Fulgur_Anjanath** mo
 * **Gammoth** mo
 * **Gargwa** mo
 * **Gendrome** mo
 * **Glavenus** mo
-* **Gold Rathian** mo
+* **Gold_Rathian** mo
 * **Gravios** mo
-* **Great Baggi** mo
+* **Great_Baggi** mo
 * **Great Jaggi** mo
-* **Green Congalala** mo
-* **Green Narcacuga** mo
-* **Grimclaw Tigrex** mo
+* **Green_Congalala** mo
+* **Green_Narcacuga** mo
+* **Grimclaw_Tigrex** mo
 * **Gypceros** mo
-* **Hellblade Glavenus** mo
+* **Hellblade_Glavenus** mo
 * **Hermitaur** mo
 * **Iodrome** mo
-* **Jade Barroth** mo
+* **Jade_Barroth** mo
 * **Jaggi** mo
 * **Jaggia** mo 
-* **Kecha Wacha** mo
+* **Kecha_Wacha** mo
 * **Khezu** mo
 * **Kirin** mo
 * **Konchu** mo
-* **Kulu Ya-Ku** mo
-* **Kushala Daora** mo
+* **Kulu_Ya-Ku** mo
+* **Kushala_Daora** mo
 * **Lagiacrus** mo
 * **Lagombi** mo
 * **Larinoth** mo
 * **Legiana** mo
 * **Ludroth** mo
 * **Mitzutsune** mo
-* **Molten Tigrex** mo
+* **Molten_Tigrex** mo
 * **Monoblos** mo
 * **Nergigante** mo
 * **Nerscylla** mo
 * **Oltura** mo
-* **Oroshi Kirin** mo
+* **Oroshi_Kirin** mo
 * **Palamute** mo
 * **Paolumu** mo
-* **Pink Rathian**
+* **Pink_Rathian**
 * **Plesioth** mo
 * **Popo** mo
 * **Pukei-Pukei** mo
-* **Purple Gypceros** mo
-* **Purple Ludroth** mo
+* **Purple_Gypceros** mo
+* **Purple_Ludroth** mo
 * **Qurupeco** mo
 * **Rathalos** mo
 * **Rathian** mo001
-* **Red Khezu** mo
+* **Red_Khezu** mo
 * **Rhenoplos** mo
-* **Royal Ludroth** mo
-* **Ruby Basarios** mo
-* **Sand Barioth** mo
-* **Seltas Queen** mo
+* **Royal_Ludroth** mo
+* **Ruby_Basarios** mo
+* **Sand_Barioth** mo
+* **Seltas_Queen** mo
 * **Seregios** mo
 * **Shakalaka** mo
-* **Shrouded Nerscylla** mo
-* **Silver Rathalos** mo
-* **Silverwind Nargacuga** mo
+* **Shrouded_Nerscylla** mo
+* **Silver_Rathalos** mo
+* **Silverwind_Nargacuga** mo
 * **Slagtoth** mo
-* **Soulseer Mitzutsune** mo
+* **Soulsee_ Mitzutsune** mo
 * **Stygian Zinogre** mo
 * **Tetsucabra** mo
-* **Thunderlord Zinogre** mo
+* **Thunderlord_Zinogre** mo
 * **Tigrex** mo
-* **Tobi-Kadachi** mo
+* **Tobi_Kadachi** mo
 * **Uragaan** mo
 * **Velkhana** mo
 * **Velocidrome** mo
 * **Velociprey** mo
-* **White Monoblos** mo
+* **White_Monoblos** mo
 * **Yian Garuga** mo
-* **Yian Kut-Ku** mo
+* **Yian_Kut-Ku** mo
 * **Zamtrios** mo
 * **Zinogre** mo
 * **Makili_Pietru** mo300
