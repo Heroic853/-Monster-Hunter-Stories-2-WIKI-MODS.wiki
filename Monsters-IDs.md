@@ -1,28 +1,28 @@
-* **Anjanath**
-* **Apceros**
-* **Aptonoth**
-* **Arzuros**
-* **Ash Kecha Wacha**
-* **Astalos**
-* **Azure Rathalos**
-* **Barioth**
-* **Barroth**
-* **Basarios**
-* **Bazelgeuse**
-* **Bhanbara**
-* **Black Diablos**
-* **Black Gravios**
-* **Bloodbath Diablos**
-* **Blue Yian Kut-Ku**
-* **Boltreaver Astalos**
-* **Brachydios**
-* **Brute Tigrex**
-* **Bulldrome**
-* **Bullfango**
-* **Cephadrome**
-* **Cephalos**
-* **Conga**
-* **Congalala**
+* **Anjanath** mo
+* **Apceros** mo
+* **Aptonoth** mo
+* **Arzuros** mo
+* **Ash Kecha Wacha** mo
+* **Astalos** mo
+* **Azure Rathalos** mo
+* **Barioth** mo
+* **Barroth** mo
+* **Basarios** mo
+* **Bazelgeuse** mo
+* **Bhanbara** mo
+* **Black Diablos** mo
+* **Black Gravios** mo
+* **Bloodbath Diablos** mo
+* **Blue Yian Kut-Ku** mo
+* **Boltreaver Astalos** mo
+* **Brachydios** mo
+* **Brute Tigrex** mo
+* **Bulldrome** mo
+* **Bullfango** mo
+* **Cephadrome** mo
+* **Cephalos** mo
+* **Conga** mo
+* **Congalala** mo
 * **Crimson Qurupeco**
 * **Daimyo Hermitaur**
 * **Desert Seltas Queen**
