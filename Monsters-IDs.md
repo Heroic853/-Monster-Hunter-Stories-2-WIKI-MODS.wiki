@@ -79,7 +79,7 @@
 * **Purple Ludroth** mo
 * **Qurupeco** mo
 * **Rathalos** mo
-* **Rathian** mo
+* **Rathian** mo001
 * **Red Khezu** mo
 * **Rhenoplos** mo
 * **Royal Ludroth** mo
