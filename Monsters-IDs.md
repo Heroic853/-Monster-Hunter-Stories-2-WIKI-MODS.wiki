@@ -23,52 +23,52 @@
 * **Cephalos** mo
 * **Conga** mo
 * **Congalala** mo
-* **Crimson Qurupeco**
-* **Daimyo Hermitaur**
-* **Desert Seltas Queen**
-* **Deviljho**
-* **Diablos**
-* **Dreadking Rathalos**
-* **Dreadqueen Rathian**
-* **Durambos**
-* **Elderfrost Gammoth**
-* **Fulgur Anjanath**
-* **Gammoth**
-* **Gargwa**
-* **Gendrome**
-* **Glavenus**
-* **Gold Rathian**
-* **Gravios**
-* **Great Baggi**
-* **Great Jaggi**
-* **Green Congalala**
-* **Green Narcacuga**
-* **Grimclaw Tigrex**
-* **Gypceros**
-* **Hellblade Glavenus**
-* **Hermitaur**
-* **Iodrome**
-* **Jade Barroth**
-* **Jaggi**
-* **Jaggia**
-* **Kecha Wacha**
-* **Khezu**
-* **Kirin**
-* **Konchu**
-* **Kulu Ya-Ku**
-* **Kushala Daora**
-* **Lagiacrus**
-* **Lagombi**
-* **Larinoth**
-* **Legiana**
-* **Ludroth**
-* **Mitzutsune**
-* **Molten Tigrex**
-* **Monoblos**
-* **Nergigante**
-* **Nerscylla**
-* **Oltura**
-* **Oroshi Kirin**
+* **Crimson Qurupeco** mo
+* **Daimyo Hermitaur** mo 
+* **Desert Seltas Queen** mo
+* **Deviljho** mo
+* **Diablos** mo
+* **Dreadking Rathalos** mo
+* **Dreadqueen Rathian** mo
+* **Durambos** mo
+* **Elderfrost Gammoth** mo
+* **Fulgur Anjanath** mo
+* **Gammoth** mo
+* **Gargwa** mo
+* **Gendrome** mo
+* **Glavenus** mo
+* **Gold Rathian** mo
+* **Gravios** mo
+* **Great Baggi** mo
+* **Great Jaggi** mo
+* **Green Congalala** mo
+* **Green Narcacuga** mo
+* **Grimclaw Tigrex** mo
+* **Gypceros** mo
+* **Hellblade Glavenus** mo
+* **Hermitaur** mo
+* **Iodrome** mo
+* **Jade Barroth** mo
+* **Jaggi** mo
+* **Jaggia** mo 
+* **Kecha Wacha** mo
+* **Khezu** mo
+* **Kirin** mo
+* **Konchu** mo
+* **Kulu Ya-Ku** mo
+* **Kushala Daora** mo
+* **Lagiacrus** mo
+* **Lagombi** mo
+* **Larinoth** mo
+* **Legiana** mo
+* **Ludroth** mo
+* **Mitzutsune** mo
+* **Molten Tigrex** mo
+* **Monoblos** mo
+* **Nergigante** mo
+* **Nerscylla** mo
+* **Oltura** mo
+* **Oroshi Kirin** mo
 * **Palamute**
 * **Paolumu**
 * **Pink Rathian**
