@@ -69,48 +69,48 @@
 * **Nerscylla** mo
 * **Oltura** mo
 * **Oroshi Kirin** mo
-* **Palamute**
-* **Paolumu**
+* **Palamute** mo
+* **Paolumu** mo
 * **Pink Rathian**
-* **Plesioth**
-* **Popo**
-* **Pukei-Pukei**
-* **Purple Gypceros**
-* **Purple Ludroth**
-* **Qurupeco**
-* **Rathalos**
-* **Rathian**
-* **Red Khezu**
-* **Rhenoplos**
-* **Royal Ludroth**
-* **Ruby Basarios**
-* **Sand Barioth**
-* **Seltas Queen**
-* **Seregios**
-* **Shakalaka**
-* **Shrouded Nerscylla**
-* **Silver Rathalos**
-* **Silverwind Nargacuga**
-* **Slagtoth**
-* **Soulseer Mitzutsune**
-* **Stygian Zinogre**
-* **Tetsucabra**
-* **Thunderlord Zinogre**
-* **Tigrex**
-* **Tobi-Kadachi**
-* **Uragaan**
-* **Velkhana**
-* **Velocidrome**
-* **Velociprey**
-* **White Monoblos**
-* **Yian Garuga**
-* **Yian Kut-Ku**
-* **Zamtrios**
-* **Zinogre**
-* **Makili_Pietru**
-* **Makili_Nova**
-* **Ratha**
-* **Tigrex_Ex**
-* **Aphoton_Ex**
-* **Agnaktor_Ex**
-* **Corupted_Ratha**
+* **Plesioth** mo
+* **Popo** mo
+* **Pukei-Pukei** mo
+* **Purple Gypceros** mo
+* **Purple Ludroth** mo
+* **Qurupeco** mo
+* **Rathalos** mo
+* **Rathian** mo
+* **Red Khezu** mo
+* **Rhenoplos** mo
+* **Royal Ludroth** mo
+* **Ruby Basarios** mo
+* **Sand Barioth** mo
+* **Seltas Queen** mo
+* **Seregios** mo
+* **Shakalaka** mo
+* **Shrouded Nerscylla** mo
+* **Silver Rathalos** mo
+* **Silverwind Nargacuga** mo
+* **Slagtoth** mo
+* **Soulseer Mitzutsune** mo
+* **Stygian Zinogre** mo
+* **Tetsucabra** mo
+* **Thunderlord Zinogre** mo
+* **Tigrex** mo
+* **Tobi-Kadachi** mo
+* **Uragaan** mo
+* **Velkhana** mo
+* **Velocidrome** mo
+* **Velociprey** mo
+* **White Monoblos** mo
+* **Yian Garuga** mo
+* **Yian Kut-Ku** mo
+* **Zamtrios** mo
+* **Zinogre** mo
+* **Makili_Pietru** mo300
+* **Makili_Nova** mo 
+* **Ratha** mo
+* **Tigrex_Ex** mo
+* **Aphoton_Ex** mo
+* **Agnaktor_Ex** mo
+* **Corupted_Ratha** mo
