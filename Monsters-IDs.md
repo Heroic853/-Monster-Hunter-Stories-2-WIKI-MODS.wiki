@@ -1,4 +1,5 @@
 * **Anjanath** mo1100_00
+* **Agnaktor** mo349
 * **Amatsu** mo1058_00
 * **Apceros** mo118
 * **Aptonoth** mo052
@@ -87,6 +88,7 @@
 * **Paolumu** mo1110_00
 * **Pink_Rathian** mo003
 * **Plesioth** mo366
+* **Pterowyvern** mo606
 * **Popo** mo?
 * **Pukei-Pukei** mo1102_00
 * **Purple_Gypceros** mo?
@@ -110,7 +112,7 @@
 * **Shrouded_Nerscylla** mo096
 * **Silver_Rathalos** mo006
 * **Old Silver Rathalos** mo505
-* **Silverwind_Nargacuga** mo
+* **Silverwind_Nargacuga** mo1037_04
 * **Silver Arzoruth** mo502
 * **Slagtoth** mo054 / mo055
 * **Soulser_ Mitzutsune** mo1082_04
