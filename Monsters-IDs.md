@@ -1,84 +1,101 @@
-* **Anjanath** mo
-* **Apceros** mo
-* **Aptonoth** mo
-* **Arzuros** mo
-* **Ash_Kecha_Wacha** mo
-* **Astalos** mo
-* **Azure_Rathalos** mo
-* **Barioth** mo
-* **Barroth** mo
-* **Basarios** mo
-* **Bazelgeuse** mo
-* **Bhanbara** mo
-* **Black_Diablos** mo
-* **Black Gravios** mo
-* **Bloodbath_Diablos** mo
-* **Blue_Yian_Kut-Ku** mo
-* **Boltreaver_Astalos** mo
-* **Brachydios** mo
-* **Brute_Tigrex** mo
-* **Bulldrome** mo
-* **Bullfango** mo
-* **Cephadrome** mo
-* **Cephalos** mo
-* **Conga** mo
-* **Congalala** mo
-* **Crimson_Qurupeco** mo
-* **Daimyo_Hermitaur** mo 
-* **Desert_Seltas_Queen** mo
-* **Deviljho** mo
-* **Diablos** mo
-* **Dreadking_Rathalos** mo
-* **Dreadqueen_Rathian** mo
-* **Durambos** mo
-* **Elderfrost_Gammoth** mo
-* **Fulgur_Anjanath** mo
-* **Gammoth** mo
-* **Gargwa** mo
-* **Gendrome** mo
-* **Glavenus** mo
-* **Gold_Rathian** mo
-* **Gravios** mo
-* **Great_Baggi** mo
-* **Great Jaggi** mo
-* **Green_Congalala** mo
-* **Green_Narcacuga** mo
-* **Grimclaw_Tigrex** mo
-* **Gypceros** mo
-* **Hellblade_Glavenus** mo
-* **Hermitaur** mo
-* **Iodrome** mo
-* **Jade_Barroth** mo
-* **Jaggi** mo
-* **Jaggia** mo 
-* **Kecha_Wacha** mo
-* **Khezu** mo
-* **Kirin** mo
-* **Konchu** mo
-* **Kulu_Ya-Ku** mo
-* **Kushala_Daora** mo
-* **Lagiacrus** mo
-* **Lagombi** mo
-* **Larinoth** mo
-* **Legiana** mo
-* **Ludroth** mo
-* **Mitzutsune** mo
-* **Molten_Tigrex** mo
-* **Monoblos** mo
-* **Nergigante** mo
-* **Nerscylla** mo
-* **Oltura** mo
-* **Oroshi_Kirin** mo
-* **Palamute** mo
-* **Paolumu** mo
-* **Pink_Rathian**
-* **Plesioth** mo
-* **Popo** mo
-* **Pukei-Pukei** mo
-* **Purple_Gypceros** mo
-* **Purple_Ludroth** mo
-* **Qurupeco** mo
-* **Rathalos** mo
+* **Anjanath** mo1100_00
+* **Amatsu** mo1058_00
+* **Apceros** mo118
+* **Aptonoth** mo052
+* **EX Aptonoth** mo321
+* **Arzuros** mo342
+* **Ash_Kecha_Wacha** mo090
+* **Astalos** mo1081_00
+* **Azure_Rathalos** mo004
+* **Barioth** mo325 / mo604
+* **Barroth** mo318
+* **Basarios** mo038
+* **Bazelgeuse** mo1118_00
+* **Bhanbara** mo068 / mo069 / mo070 / mo306
+* **Black_Diablos** mo100
+* **Black Gravios** mo041
+* **Bloodbath_Diablos** mo1007_04
+* **Blue_Yian_Kut-Ku** mo008
+* **Boltreaver_Astalos** mo1081_04
+* **Brachydios** mo044
+* **Brute_Tigrex** mo012 / em613
+* **Bulldrome** mo330
+* **Bullfango** mo363
+* **Cephadrome** mo105
+* **Cephalos** mo?
+* **Conga** mo017
+* **Congalala** mo063
+* **Corupted Rathalos** mo302 mo401 / mo702 / mo704 / mo709
+* **Corupted Tigrex** mo324
+* **Corupted Baroth** mo320
+* **Corupted Little Ratha** mo701 / mo710
+* **Corupted_Agnaktor** mo351
+* **Crimson_Qurupeco** mo341
+* **Daimyo_Hermitaur** mo107
+* **Desert_Seltas_Queen** mo1069_01
+* **Deviljho** mo042
+* **Old_Deviljho** mo507
+* **Diablos** mo099
+* **Dreadking_Rathalos** mo1002_04
+* **Dreadqueen_Rathian** mo1001_04
+* **Durambos** mo1055_00
+* **Elderfrost_Gammoth** mo1083_04
+* **Emerald Congala** mo018
+* **Fatalis** mo077
+* **Feline** mo365
+* **Fulgur_Anjanath** mo1100_01
+* **Gammoth** mo1083_00
+* **Gargwa** mo050
+* **Gendrome** mo013 / mo059
+* **Glavenus** mo1080_00
+* **Old Glavenus** mo501
+* **Glacial Agnaktor** mo350
+* **Gold_Rathian** mo005
+* **Gravios** mo040
+* **Great_Baggi** mo314
+* **Baggi** mo313
+* **Great Jaggi** mo015
+* **Silver Great Baggi** mo510
+* **Green_Narcacuga** mo360
+* **Grimclaw_Tigrex** mo1032_04
+* **Gypceros** mo009
+* **Hellblade_Glavenus** mo1080_04
+* **Hermitaur** mo109
+* **Iodrome** mo014 / mo060
+* **Jade_Barroth** mo319
+* **Jaggi** mo057
+* **Jaggia** mo056
+* **Kecha_Wacha** mo020
+* **Khezu** mo036
+* **Kirin** mo034
+* **Konchu** mo073 / mo074 / mo075 / mo076
+* **Kulu_Ya-Ku** mo1107_00
+* **Kushala_Daora** mo031
+* **Old Khusha Doara** mo506
+* **Kulve Taroth** mo699 / mo1117_00
+* **Lagiacrus** mo346
+* **Lagombi** mo047
+* **Larinoth** mo600
+* **Legiana** mo602 / mo1111_00
+* **Ludroth** mo339 / ?
+* **Mitzutsune** mo?
+* **Molten_Tigrex** mo080
+* **Monoblos** mo101 / mo612
+* **Nergigante** mo1103_00
+* **Nerscylla** mo027
+* **Nargacuga** mo359
+* **Oltura** mo700
+* **Oroshi_Kirin** mo035
+* **Palamute**  _none_ mo615 / _fire_ mo616 / _water_ mo617 / _ice_ mo619 / _elettro_ mo618 / _dragon_ mo620
+* **Paolumu** mo1110_00
+* **Pink_Rathian** mo003
+* **Plesioth** mo366
+* **Popo** mo?
+* **Pukei-Pukei** mo1102_00
+* **Purple_Gypceros** mo?
+* **Purple_Ludroth** mo317
+* **Qurupeco** mo340
+* **Rathalos** mo002 / mo603 / mo703
 * **Rathian** mo001
 * **Red_Khezu** mo
 * **Rhenoplos** mo
