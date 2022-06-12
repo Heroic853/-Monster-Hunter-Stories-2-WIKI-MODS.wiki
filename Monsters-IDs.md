@@ -31,6 +31,7 @@
 * **Crimson_Qurupeco** mo341
 * **Daimyo_Hermitaur** mo107
 * **Desert_Seltas_Queen** mo1069_01
+* **Desert Seltas** mo1076_01
 * **Deviljho** mo042
 * **Old_Deviljho** mo507
 * **Diablos** mo099
@@ -60,6 +61,7 @@
 * **Hellblade_Glavenus** mo1080_04
 * **Hermitaur** mo109
 * **Iodrome** mo014 / mo060
+* **Ivory Lagiacrus** mo347
 * **Jade_Barroth** mo319
 * **Jaggi** mo057
 * **Jaggia** mo056
@@ -91,7 +93,7 @@
 * **Pterowyvern** mo606
 * **Popo** mo?
 * **Pukei-Pukei** mo1102_00
-* **Purple_Gypceros** mo?
+* **Purple_Gypceros** mo010
 * **Purple_Ludroth** mo317
 * **Qurupeco** mo340
 * **Rathalos** mo002 / mo603 / mo703
