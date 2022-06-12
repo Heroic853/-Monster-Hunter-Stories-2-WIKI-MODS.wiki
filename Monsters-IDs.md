@@ -104,6 +104,7 @@
 * **Rathalos Glich** mo705
 * **Ratha** mo400
 * **Rathian** mo001
+* **Ruby Basario** mo039
 * **Red_Khezu** mo037 
 * **Old Red Khezu** mo509
 * **Rhenoplos** mo?
@@ -123,6 +124,7 @@
 * **Silverwind_Nargacuga** mo1037_04
 * **Silver Arzoruth** mo502
 * **Slagtoth** mo054 / mo055
+* **Srone Uraagan** mo344
 * **Soulser_ Mitzutsune** mo1082_04
 * **Stygian Zinogre** mo049
 * **Tetsucabra** mo1066_00
