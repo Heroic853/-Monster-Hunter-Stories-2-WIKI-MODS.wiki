@@ -96,18 +96,25 @@
 * **Purple_Ludroth** mo317
 * **Qurupeco** mo340
 * **Rathalos** mo002 / mo603 / mo703
+* **Rathalos Glich** mo705
+* **Ratha** mo400
 * **Rathian** mo001
-* **Red_Khezu** mo
-* **Rhenoplos** mo
-* **Royal_Ludroth** mo
-* **Ruby_Basarios** mo
-* **Sand_Barioth** mo
-* **Seltas_Queen** mo
-* **Seregios** mo
-* **Shakalaka** mo
-* **Shrouded_Nerscylla** mo
-* **Silver_Rathalos** mo
+* **Red_Khezu** mo037 
+* **Old Red Khezu** mo509
+* **Rhenoplos** mo?
+* **Royal_Ludroth** mo?
+* **Rajang** mo019
+* **Ruby_Basarios** mo039
+* **Sand_Barioth** mo326
+* **Seltas_Queen** mo1069_00
+* **Seregios** mo088
+* **Old Seregios** mod512
+* **Shakalaka** mo331
+* **Shrouded_Nerscylla** mo096
+* **Silver_Rathalos** mo006
+* **Old Silver Rathalos** mo505
 * **Silverwind_Nargacuga** mo
+* **Silver Arzoruth** mo502
 * **Slagtoth** mo
 * **Soulsee_ Mitzutsune** mo
 * **Stygian Zinogre** mo
