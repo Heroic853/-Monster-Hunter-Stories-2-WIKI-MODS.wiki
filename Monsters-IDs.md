@@ -25,11 +25,8 @@
 * **Cephalos** mo?
 * **Conga** mo017
 * **Congalala** mo063
-* **Corupted Rathalos** mo302 mo401 / mo702 / mo704 / mo709
-* **Corupted Tigrex** mo324
 * **Corupted Baroth** mo320
 * **Corupted Little Ratha** mo701 / mo710
-* **Corupted_Agnaktor** mo351
 * **Crimson_Qurupeco** mo341
 * **Daimyo_Hermitaur** mo107
 * **Desert_Seltas_Queen** mo1069_01
@@ -78,7 +75,7 @@
 * **Larinoth** mo600
 * **Legiana** mo602 / mo1111_00
 * **Ludroth** mo339 / ?
-* **Mitzutsune** mo?
+* **Mitzutsune** mo1082_00
 * **Molten_Tigrex** mo080
 * **Monoblos** mo101 / mo612
 * **Nergigante** mo1103_00
@@ -115,26 +112,29 @@
 * **Old Silver Rathalos** mo505
 * **Silverwind_Nargacuga** mo
 * **Silver Arzoruth** mo502
-* **Slagtoth** mo
-* **Soulsee_ Mitzutsune** mo
-* **Stygian Zinogre** mo
-* **Tetsucabra** mo
-* **Thunderlord_Zinogre** mo
-* **Tigrex** mo
-* **Tobi_Kadachi** mo
-* **Uragaan** mo
-* **Velkhana** mo
+* **Slagtoth** mo054 / mo055
+* **Soulser_ Mitzutsune** mo1082_04
+* **Stygian Zinogre** mo049
+* **Tetsucabra** mo1066_00
+* **Teostra** mo032
+* **Thunderlord_Zinogre** mo1057_04
+* **Tigrex** mo011 / mo609
+* **Tobi_Kadachi** mo1109_00
+* **Uragaan** mo345
+* **Velkhana** mo1124_00
 * **Velocidrome** mo
 * **Velociprey** mo
-* **White_Monoblos** mo
-* **Yian Garuga** mo
-* **Yian_Kut-Ku** mo
-* **Zamtrios** mo
-* **Zinogre** mo
+* **White_Monoblos** mo102
+* **Yian Garuga** mo30 / mo607
+* **Yian_Kut-Ku** mo007
+* **Zamtrios** mo022
+* **Zinogre** mo48 / mo611
 * **Makili_Pietru** mo300
-* **Makili_Nova** mo 
-* **Ratha** mo
-* **Tigrex_Ex** mo
-* **Aphoton_Ex** mo
-* **Agnaktor_Ex** mo
-* **Corupted_Ratha** mo
+* **Makili_Nova** mo301 / mo404
+* **Ratha** mo400
+* **Tigrex_Ex** mo324
+* **Uraagan Ex** mo352
+* **Aphoton_Ex** mo321
+* **Agnaktor_Ex** mo351
+* **Corupted_Ratha** mo302 mo401 / mo702 / mo704 / mo709
+* **Kurenai Goukami** mo500
