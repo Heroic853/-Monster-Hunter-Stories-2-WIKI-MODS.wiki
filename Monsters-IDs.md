@@ -56,8 +56,10 @@
 * **Great Jaggi** mo015
 * **Silver Great Baggi** mo510
 * **Green_Narcacuga** mo360
+* **Green Plesioth** mo367
 * **Grimclaw_Tigrex** mo1032_04
 * **Gypceros** mo009
+* **Guardian Rathalos** mo706 / mo708
 * **Hellblade_Glavenus** mo1080_04
 * **Hermitaur** mo109
 * **Iodrome** mo014 / mo060
@@ -67,6 +69,7 @@
 * **Jaggia** mo056
 * **Kecha_Wacha** mo020
 * **Khezu** mo036
+* **Kelbi** mo064
 * **Kirin** mo034
 * **Konchu** mo073 / mo074 / mo075 / mo076
 * **Kulu_Ya-Ku** mo1107_00
@@ -88,6 +91,7 @@
 * **Oroshi_Kirin** mo035
 * **Palamute**  _none_ mo615 / _fire_ mo616 / _water_ mo617 / _ice_ mo619 / _elettro_ mo618 / _dragon_ mo620
 * **Paolumu** mo1110_00
+* **Pogie** mo303
 * **Pink_Rathian** mo003
 * **Plesioth** mo366
 * **Pterowyvern** mo606
@@ -104,6 +108,7 @@
 * **Old Red Khezu** mo509
 * **Rhenoplos** mo?
 * **Royal_Ludroth** mo?
+* **Remombra** mo061
 * **Rajang** mo019
 * **Ruby_Basarios** mo039
 * **Sand_Barioth** mo326
@@ -114,6 +119,7 @@
 * **Shrouded_Nerscylla** mo096
 * **Silver_Rathalos** mo006
 * **Old Silver Rathalos** mo505
+* **Selatas** mo067 / mo1076_00
 * **Silverwind_Nargacuga** mo1037_04
 * **Silver Arzoruth** mo502
 * **Slagtoth** mo054 / mo055
@@ -126,8 +132,8 @@
 * **Tobi_Kadachi** mo1109_00
 * **Uragaan** mo345
 * **Velkhana** mo1124_00
-* **Velocidrome** mo
-* **Velociprey** mo
+* **Velocidrome** mo016
+* **Velociprey** mo058 / mo601
 * **White_Monoblos** mo102
 * **Yian Garuga** mo30 / mo607
 * **Yian_Kut-Ku** mo007
